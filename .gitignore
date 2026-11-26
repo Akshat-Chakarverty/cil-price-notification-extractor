@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+
+# Generated build files
+.pyinstaller/
+.pyinstaller-*/
+pyinstaller/
+dist/
+.pyi/
+Output/
+
+# Secrets and signing keys
+*.pfx
+*.p12
+
+tesseract/
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
