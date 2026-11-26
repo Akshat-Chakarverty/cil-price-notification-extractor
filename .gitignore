@@ -30,3 +30,5 @@ tesseract/
 .env.*
 *.pem
 *.key
+# Installer binary is distributed through GitHub Releases
+installer/*.exe
